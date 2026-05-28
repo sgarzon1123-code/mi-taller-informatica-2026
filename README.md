@@ -14,3 +14,6 @@ Este repositorio contiene el desarrollo de una aplicación web realizada en el m
 * Backend: A definir
 * Base de Datos: A definir
 
+## Estado del Proyecto
+
+Proyecto en desarrollo.
